@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="fr" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Wagarzam Tiss — Linge de lit, bain & tissus · Sidi Ghanem, Marrakech</title>
+  <meta name="description" content="Fabricant de linge de maison à Sidi Ghanem, Marrakech : draps, housses de couette, couettes, taies, literie, serviettes et tissus. Prix HT affichés, commande sur WhatsApp. Partenaire textile des hôtels, riads et maisons d'hôtes.">
+  <meta name="theme-color" content="#FAF8F5">
+  <link rel="icon" type="image/png" href="assets/img/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <link rel="canonical" href="https://wagarzamtiss.com/">
+  <meta property="og:url" content="https://wagarzamtiss.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_MA">
+  <meta property="og:title" content="Wagarzam Tiss — Le linge de lit, au cœur de Marrakech">
+  <meta property="og:description" content="Draps, housses de couette, couettes, taies, literie et serviettes en coton et polycoton. Rue Sidi Ghanem, Marrakech.">
+  <meta property="og:image" content="https://wagarzamtiss.com/assets/img/photos/housse-broderie-rouge.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&display=swap">
+
+  <!-- Styles critiques de l'intro : inline pour couvrir la page dès le premier affichage -->
+  <style>
+    /* Fond de l'intro : sombre pour se fondre dans la vidéo (fond noir/doré).
+       Pour un fond crème, remplacez par #FAF8F5. */
+    :root { --intro-bg: #0A0A09; --intro-cream: #FAF8F5; }
+    .intro { position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center; overflow: hidden;
+      background: var(--intro-bg); opacity: 1; transition: opacity .8s ease-out, background-color .6s ease;
+      touch-action: none; overscroll-behavior: none; }
+    .no-js .intro { display: none; }
+    .intro.is-leaving { opacity: 0; pointer-events: none; }
+    .intro__video { position: absolute; top: 50%; left: 50%; width: 100%; height: 100%; object-fit: cover;
+      transform: translate(-50%, -50%); opacity: 0; transition: opacity .6s ease-out; background: transparent; }
+    .intro.is-playing .intro__video { opacity: 1; }
+    /* Écrans verticaux ou presque carrés (smartphones, tablettes en portrait) :
+       cadrage centré — le logo n'est jamais rogné, bords fondus dans le fond. */
+    @media (max-aspect-ratio: 5/4) {
+      .intro__video { width: 160vw; height: auto; aspect-ratio: 16 / 9; object-fit: contain;
+        -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 16%, #000 84%, transparent 100%);
+                mask-image: linear-gradient(to bottom, transparent 0, #000 16%, #000 84%, transparent 100%); }
+    }
+    .intro__poster { position: relative; width: min(44vw, 176px); height: auto; border-radius: 50%; opacity: 0;
+      transform: scale(.96); transition: opacity .9s ease, transform 1.8s cubic-bezier(.2,.7,.2,1);
+      box-shadow: 0 18px 50px -24px rgba(60, 40, 20, .35); }
+    .intro.is-poster { background: var(--intro-cream); }
+    .intro.is-poster .intro__video { display: none; }
+    .intro.is-poster .intro__poster { opacity: 1; transform: none; }
+    .intro__skip { position: absolute; right: max(18px, env(safe-area-inset-right)); bottom: max(18px, env(safe-area-inset-bottom));
+      min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid rgba(255,255,255,.22);
+      background: transparent; color: rgba(255,255,255,.72); font: 500 11px/1 'Jost', system-ui, sans-serif;
+      letter-spacing: .22em; text-transform: uppercase; cursor: pointer; opacity: 0;
+      animation: wz-skip-in .6s ease .9s forwards; transition: color .2s, border-color .2s; -webkit-tap-highlight-color: transparent; }
+    .intro__skip:hover, .intro__skip:focus-visible { color: #fff; border-color: rgba(255,255,255,.5); outline: none; }
+    .intro.is-poster .intro__skip { color: rgba(29,25,21,.6); border-color: rgba(29,25,21,.18); }
+    @keyframes wz-skip-in { to { opacity: 1; } }
+    html.intro-lock { overflow: hidden; }
+  </style>
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.className = document.documentElement.className.replace('no-js', 'js');</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeGoodsStore",
+    "name": "Wagarzam Tiss",
+    "description": "Fabricant de linge de maison : linge de lit, bain, tissus et décoration. Partenaire textile de l'hôtellerie et de l'hébergement.",
+    "image": "https://wagarzamtiss.com/assets/img/photos/atelier-rouleaux-tissus.jpg",
+    "telephone": "+212661400512",
+    "email": "wagarzamtiss@gmail.com",
+    "priceRange": "DH",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rue Sidi Ghanem, Bloc 5, Quartier industriel",
+      "addressLocality": "Marrakech",
+      "postalCode": "40000",
+      "addressCountry": "MA"
+    },
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      "opens": "08:30",
+      "closes": "19:00"
+    }],
+    "sameAs": [
+      "https://www.instagram.com/wagarzamtiss/",
+      "https://www.facebook.com/profile.php?id=61572760656817"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ================= INTRO VIDÉO (6 s, une fois par session) ================= -->
+  <div id="intro" class="intro" aria-label="Introduction Wagarzam Tiss">
+    <video class="intro__video" muted autoplay playsinline preload="metadata"
+           disablepictureinpicture disableremoteplayback aria-hidden="true"></video>
+    <img class="intro__poster" src="assets/img/logo-wagarzam.png" alt="Wagarzam Tiss" width="200" height="200" decoding="async">
+    <button type="button" class="intro__skip">Passer</button>
+  </div>
+  <script>
+  /* Intro : lecture 6 s → fondu 0,8 s → retrait complet du DOM (zéro mémoire ensuite).
+     ?intro dans l'adresse = rejouer l'intro (pratique en démo client). */
+  (function () {
+    var d = document.documentElement, intro = document.getElementById('intro');
+    if (!intro) { d.classList.add('is-ready'); return; }
+    var force = /[?&]intro\b/.test(location.search), seen = false;
+    try { seen = sessionStorage.getItem('wz-intro') === '1'; } catch (e) {}
+    if (seen && !force) { intro.parentNode.removeChild(intro); d.classList.add('is-ready'); return; }
+    try { sessionStorage.setItem('wz-intro', '1'); } catch (e) {}
+
+    d.classList.add('intro-lock');
+    var v = intro.querySelector('video'), skip = intro.querySelector('.intro__skip');
+    var DURATION = 6000, started = false, done = false, posterShown = false, timers = [];
+    var later = function (fn, ms) { timers.push(setTimeout(fn, ms)); };
+
+    function stopVideo() {
+      try { v.pause(); while (v.firstChild) v.removeChild(v.firstChild); v.removeAttribute('src'); v.load(); } catch (e) {}
+    }
+    function finish() {
+      if (done) return; done = true;
+      timers.forEach(clearTimeout);
+      d.classList.remove('intro-lock'); d.classList.add('is-ready');
+      intro.classList.add('is-leaving');
+      try { document.dispatchEvent(new CustomEvent('wz:intro-done')); } catch (e) {}
+      var cleaned = false;
+      var cleanup = function () {
+        if (cleaned) return; cleaned = true;
+        intro.style.display = 'none'; stopVideo();
+        if (intro.parentNode) intro.parentNode.removeChild(intro);
+      };
+      intro.addEventListener('transitionend', function (e) { if (e.target === intro) cleanup(); });
+      setTimeout(cleanup, 950);
+    }
+    function showPoster() {
+      if (done || posterShown) return; posterShown = true;
+      timers.forEach(clearTimeout); stopVideo();
+      intro.classList.remove('is-playing'); intro.classList.add('is-poster');
+      later(finish, 2000);
+    }
+
+    skip.addEventListener('click', finish);
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') finish(); });
+
+    var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var saveData = navigator.connection && navigator.connection.saveData;
+    if (reduce || saveData) { showPoster(); return; }
+
+    v.muted = true; v.defaultMuted = true; v.playsInline = true;
+    v.addEventListener('playing', function () {
+      if (started || posterShown) return; started = true;
+      intro.classList.add('is-playing');
+      timers.forEach(clearTimeout); timers = [];
+      later(finish, Math.max(0, DURATION - v.currentTime * 1000));
+    });
+    v.addEventListener('ended', finish);
+
+    // Deux encodages : 720p pour mobile (0,8 Mo), 1080p pour grand écran (1,6 Mo).
+    var mobile = window.matchMedia && matchMedia('(max-width: 960px)').matches;
+    var src = document.createElement('source');
+    src.src = mobile ? 'assets/video/intro-wagarzam-mobile.mp4' : 'assets/video/intro-wagarzam.mp4';
+    src.type = 'video/mp4';
+    src.addEventListener('error', showPoster);
+    v.appendChild(src);
+    var p = v.play();
+    if (p && p.catch) p.catch(function () { if (!started) showPoster(); });
+
+    later(function () { if (!started) showPoster(); }, 3000); // réseau lent : logo à la place
+    later(finish, 9500);                                       // filet de sécurité absolu
+  })();
+  </script>
+
+  <a class="skip-link" href="#collection">Aller à la collection</a>
+  <div id="top-sentinel" aria-hidden="true"></div>
+
+  <!-- ================= EN-TÊTE ================= -->
+  <header class="site-header" id="site-header">
+    <div class="container header__bar">
+      <a href="#accueil" class="brand" aria-label="Wagarzam Tiss — accueil">
+        <img src="assets/img/logo-wagarzam.png" alt="" width="44" height="44" decoding="async">
+        <span class="brand__name"><b>WAGARZAM</b><small>Tiss · Marrakech</small></span>
+      </a>
+
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="#collection">Collection</a>
+        <a href="#matieres">Matières</a>
+        <a href="#hotellerie">Hôtellerie</a>
+        <a href="#commander">Commander</a>
+        <a href="#magasin">Magasin</a>
+      </nav>
+
+      <div class="header__actions">
+        <button type="button" class="quote-btn" id="open-quote" aria-label="Ouvrir mon devis">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+          <span class="quote-btn__label">Devis</span>
+          <span class="quote-btn__count" id="quote-count" data-empty>0</span>
+        </button>
+        <button type="button" class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu mobile -->
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <nav aria-label="Menu mobile">
+      <a href="#collection">Collection</a>
+      <a href="#matieres">Matières</a>
+      <a href="#hotellerie">Hôtellerie</a>
+      <a href="#commander">Commander</a>
+      <a href="#magasin">Magasin</a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <a class="btn btn--wa btn--block" data-wa href="https://wa.me/212661400512">
+        <svg class="ico-wa" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg> Écrire sur WhatsApp
+      </a>
+      <p><span data-hours>Du lundi au samedi, 8h30 – 19h00</span><br><a data-tel href="tel:+212661400512">06 61 40 05 12</a></p>
+    </div>
+  </div>
+
+  <main id="accueil">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="eyebrow rise" style="--d:.05s">Fabricant textile · Sidi Ghanem, Marrakech</p>
+          <h1 class="hero__title rise" style="--d:.15s">Le linge de lit, <em>au cœur de Marrakech</em></h1>
+          <p class="hero__lede rise" style="--d:.3s">Draps, housses de couette, couettes, taies, literie et serviettes en coton et polycoton, confectionnés à la main dans notre atelier. Le partenaire textile des hôtels, riads et maisons d'hôtes.</p>
+          <div class="hero__cta rise" style="--d:.42s">
+            <a href="#collection" class="btn btn--dark">Voir les produits et les prix</a>
+            <a href="#magasin" class="btn btn--ghost">Venir au magasin</a>
+          </div>
+          <ul class="hero__facts rise" style="--d:.55s">
+            <li><strong>Prix HT</strong> affichés</li>
+            <li><strong>Fait main</strong> à Sidi Ghanem</li>
+            <li><strong>Commande</strong> sur WhatsApp</li>
+          </ul>
+        </div>
+        <div class="hero__visual rise" style="--d:.2s">
+          <figure class="arch">
+            <img src="assets/img/photos/housse-broderie-rouge.jpg"
+                 alt="Linge de lit blanc à bordure brodée, Wagarzam Tiss" width="700" height="949"
+                 fetchpriority="high" decoding="async">
+          </figure>
+          <figure class="hero__inset">
+            <img src="assets/img/photos/drap-broderie-verte.jpg"
+                 alt="Détail d'une bordure brodée verte" width="700" height="949" loading="lazy" decoding="async">
+          </figure>
+          <p class="hero__caption">Bordures brodées, finitions main</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= COLLECTION ================= -->
+    <section class="section collection" id="collection">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">La collection</p>
+          <h2>Nos produits <em>et nos prix</em></h2>
+          <p>Prix unitaires en dirhams, hors taxes (HT). Pour une couleur ou une dimension particulière, ajoutez une précision à votre devis ou écrivez-nous.</p>
+        </header>
+
+        <div class="cats" id="cats" role="toolbar" aria-label="Catégories"></div>
+
+        <div class="catalog">
+          <aside class="filters" id="filters" aria-label="Filtres">
+            <div class="filters__head">
+              <p class="filters__title">Filtrer</p>
+              <button type="button" class="icon-btn" data-close-filters aria-label="Fermer les filtres">
+                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-close"/></svg>
+              </button>
+            </div>
+            <div class="filters__body" id="facets"></div>
+            <div class="filters__foot">
+              <button type="button" class="btn btn--ghost" data-reset>Effacer</button>
+              <button type="button" class="btn btn--dark" data-close-filters id="apply-filters">Voir les articles</button>
+            </div>
+          </aside>
+
+          <div class="catalog__main">
+            <div class="toolbar">
+              <label class="search">
+                <span class="sr-only">Rechercher un article</span>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg>
+                <input type="search" id="q" placeholder="Drap, 180 × 200, serviette…" autocomplete="off" enterkeyhint="search">
+              </label>
+              <button type="button" class="btn-filter" id="open-filters" aria-controls="filters">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>
+                Filtres <span class="btn-filter__n" id="filters-n"></span>
+              </button>
+              <label class="sort">
+                <span class="sr-only">Trier</span>
+                <select id="sort">
+                  <option value="pertinence">Tri : sélection</option>
+                  <option value="prix-asc">Prix croissant</option>
+                  <option value="prix-desc">Prix décroissant</option>
+                  <option value="nom">Nom A → Z</option>
+                </select>
+              </label>
+            </div>
+            <div class="active-filters" id="active-filters"></div>
+            <p class="results" id="results" aria-live="polite"></p>
+            <div class="grid" id="grid"></div>
+          </div>
+        </div>
+      </div>
+      <div class="scrim" id="scrim" hidden></div>
+    </section>
+
+    <!-- ================= ATELIER / SIGNATURE ================= -->
+    <section class="section signature" id="atelier">
+      <div class="container signature__grid">
+        <div class="signature__text" data-reveal>
+          <p class="eyebrow">L'atelier</p>
+          <h2>Le détail <em>qui signe</em></h2>
+          <p>Bordures brodées, coutures nettes, tissus choisis : chaque pièce est confectionnée à la main dans notre atelier de Sidi Ghanem. Vous choisissez la matière, nous réalisons le linge.</p>
+          <ul class="ticks">
+            <li>Coton, coton percale, coton de soie, lin</li>
+            <li>Bordures et finitions sur demande</li>
+            <li>Dimensions spécifiques : parlons-en</li>
+          </ul>
+          <a class="btn btn--ghost" data-wa="Bonjour Wagarzam Tiss, j'aimerais parler d'un projet de linge sur mesure : " href="https://wa.me/212661400512">Parler de votre projet</a>
+        </div>
+        <div class="mosaic" data-reveal>
+          <figure class="mosaic__a"><img src="assets/img/photos/drap-broderie-noire.jpg" alt="Drap blanc à bordure brodée noire" width="700" height="949" loading="lazy" decoding="async"></figure>
+          <figure class="mosaic__b"><img src="assets/img/photos/taie-broderie-rouge.jpg" alt="Taie d'oreiller à broderie rouge" width="700" height="949" loading="lazy" decoding="async"></figure>
+          <figure class="mosaic__c"><img src="assets/img/photos/lit-bordure-bleu-canard.jpg" alt="Lit en linge blanc, bordure bleu canard" width="700" height="949" loading="lazy" decoding="async"></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MATIÈRES ================= -->
+    <section class="section matieres" id="matieres">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">Nos matières</p>
+          <h2>Choisir <em>son tissu</em></h2>
+          <p>Du coton 100 % au lin, en passant par le polycoton pensé pour l'hôtellerie : à chaque usage sa matière.</p>
+        </header>
+        <div class="materials" data-reveal>
+          <button type="button" class="material" data-filter-matiere="Coton 100 %"><span class="material__swatch tx-coton"></span><b>Coton 100 %</b><span>Doux et respirant, il gagne en souplesse au fil des lavages.</span></button>
+          <button type="button" class="material" data-filter-matiere="Polycoton 50 %"><span class="material__swatch tx-polycoton"></span><b>Polycoton 50 %</b><span>Coton et polyester : résistant, sèche vite, se repasse facilement.</span></button>
+          <button type="button" class="material" data-filter-matiere="Coton percale"><span class="material__swatch tx-percale"></span><b>Coton percale</b><span>Tissage serré, toucher frais et mat.</span></button>
+          <button type="button" class="material" data-filter-matiere="Coton de soie"><span class="material__swatch tx-soie"></span><b>Coton de soie</b><span>Toucher soyeux et léger lustre.</span></button>
+          <button type="button" class="material" data-filter-matiere="Lin"><span class="material__swatch tx-lin"></span><b>Lin</b><span>Naturel, respirant, il se patine avec le temps.</span></button>
+          <button type="button" class="material" data-filter-matiere="Coton traité extérieur"><span class="material__swatch tx-exterieur"></span><b>Coton extérieur</b><span>Traité pour terrasses, piscines et jardins.</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HÔTELLERIE ================= -->
+    <section class="section section--night hotel" id="hotellerie">
+      <div class="container hotel__grid">
+        <div class="hotel__photos" data-reveal>
+          <figure><img src="assets/img/photos/lit-lodge.jpg" alt="Chambre de lodge équipée en linge de lit" width="700" height="949" loading="lazy" decoding="async"></figure>
+          <figure><img src="assets/img/photos/chambre-terracotta.jpg" alt="Chambre d'hôtel, linge de lit et jeté terracotta" width="700" height="949" loading="lazy" decoding="async"></figure>
+        </div>
+        <div class="hotel__text" data-reveal>
+          <p class="eyebrow">Hôtels · Riads · Maisons d'hôtes</p>
+          <h2>Votre partenaire textile pour <em>l'hôtellerie et l'hébergement</em></h2>
+          <p>Linge de lit, couettes, serviettes, linge de table et décoration, en standard ou confectionnés selon vos besoins.</p>
+          <ol class="hotel__list">
+            <li><b>Équipement des chambres</b><span>Draps, housses, couettes et taies, en coton 100 % ou polycoton 50 %.</span></li>
+            <li><b>Bain & piscine</b><span>Serviettes en six formats, serviettes de piscine, tapis de bain.</span></li>
+            <li><b>Table, déco & extérieur</b><span>Nappes, poufs, parasols, cotons traités pour l'extérieur.</span></li>
+            <li><b>Devis selon vos volumes</b><span>Un interlocuteur direct sur WhatsApp, des prix HT clairs.</span></li>
+          </ol>
+          <div class="hotel__cta">
+            <a class="btn btn--light" data-wa="Bonjour Wagarzam Tiss, je souhaite un devis pour équiper un établissement.&#10;Type (hôtel / riad / maison d'hôtes) : &#10;Nombre de chambres : &#10;Dimensions des lits : &#10;Articles souhaités : " href="https://wa.me/212661400512">Demander un devis établissement</a>
+            <a class="btn btn--line" href="#collection">Voir les prix</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= COMMANDER ================= -->
+    <section class="section steps" id="commander">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">Commander</p>
+          <h2>Simple, <em>en trois étapes</em></h2>
+        </header>
+        <ol class="steps__list" data-reveal>
+          <li><span class="steps__n">01</span><b>Composez votre sélection</b><p>Ajoutez articles, dimensions et quantités à votre devis, avec une précision de couleur si besoin.</p></li>
+          <li><span class="steps__n">02</span><b>Envoyez-la sur WhatsApp</b><p>Votre récapitulatif part en un clic, avec le total indicatif HT. Par e-mail si vous préférez.</p></li>
+          <li><span class="steps__n">03</span><b>Nous confirmons</b><p>Disponibilités, coloris, délais et modalités : nous revenons vers vous directement.</p></li>
+        </ol>
+        <div class="steps__cta" data-reveal>
+          <button type="button" class="btn btn--dark" data-open-quote>Voir mon devis</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MAGASIN ================= -->
+    <section class="section store" id="magasin">
+      <div class="container store__grid">
+        <div class="store__info" data-reveal>
+          <p class="eyebrow">Venir au magasin</p>
+          <h2>Sidi Ghanem, <em>Marrakech</em></h2>
+          <p class="store__lede">Passez nous voir à Marrakech, ou écrivez-nous avant de venir.</p>
+          <dl class="store__dl">
+            <div><dt>Adresse</dt><dd><span data-address>Rue Sidi Ghanem, Bloc 5 — Quartier industriel, 40000 Marrakech</span></dd></div>
+            <div><dt>Horaires</dt><dd><span data-hours>Du lundi au samedi, 8h30 – 19h00</span><span class="status" data-status hidden></span></dd></div>
+            <div><dt>Téléphone</dt><dd><a data-tel href="tel:+212661400512">06 61 40 05 12</a></dd></div>
+            <div><dt>E-mail</dt><dd><a data-email href="mailto:wagarzamtiss@gmail.com">wagarzamtiss@gmail.com</a></dd></div>
+          </dl>
+          <div class="store__cta">
+            <a class="btn btn--dark" data-maps href="https://www.google.com/maps/search/?api=1&amp;query=Wagarzam+Tiss+Sidi+Ghanem+Marrakech" target="_blank" rel="noopener">Itinéraire Google Maps</a>
+            <a class="btn btn--ghost" data-wa href="https://wa.me/212661400512">WhatsApp</a>
+          </div>
+        </div>
+        <figure class="store__photo" data-reveal>
+          <img src="assets/img/photos/atelier-rouleaux-tissus.jpg" alt="Mur de rouleaux de tissus chez Wagarzam Tiss" width="1200" height="800" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= PIED DE PAGE ================= -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img src="assets/img/logo-wagarzam.png" alt="Wagarzam Tiss" width="72" height="72" loading="lazy" decoding="async">
+        <p><em>Dream Maker</em> — linge de maison confectionné à Marrakech.</p>
+        <div class="socials">
+          <a data-social="instagram" href="https://www.instagram.com/wagarzamtiss/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".9" fill="currentColor" stroke="none"/></svg></a>
+          <a data-social="facebook" href="https://www.facebook.com/profile.php?id=61572760656817" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1Z"/></svg></a>
+          <a data-social="tiktok" href="#" target="_blank" rel="noopener" aria-label="TikTok" hidden><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.3 2.2 1.6 3.6 3.9 3.8v2.6c-1.4.1-2.6-.3-3.9-1.1v5.4c0 6.6-7.2 8.7-10.1 4-1.9-3-.7-8.3 5.4-8.5v2.8c-.5.1-1 .2-1.4.4-1.4.5-2.2 1.3-2 2.8.4 2.9 5.8 3.8 5.3-1.9V3h2.8Z"/></svg></a>
+        </div>
+      </div>
+      <nav class="footer__col" aria-label="Collection">
+        <p class="footer__h">Collection</p>
+        <a href="#collection" data-cat-link="literie">Literie & matelas</a>
+        <a href="#collection" data-cat-link="linge-de-lit">Linge de lit</a>
+        <a href="#collection" data-cat-link="bain">Bain & piscine</a>
+        <a href="#collection" data-cat-link="tissus">Tissus au mètre</a>
+        <a href="#collection" data-cat-link="deco">Table & déco</a>
+      </nav>
+      <nav class="footer__col" aria-label="La maison">
+        <p class="footer__h">La maison</p>
+        <a href="#atelier">L'atelier</a>
+        <a href="#matieres">Nos matières</a>
+        <a href="#hotellerie">Hôtellerie</a>
+        <a href="#commander">Comment commander</a>
+      </nav>
+      <div class="footer__col">
+        <p class="footer__h">Contact</p>
+        <span data-address>Rue Sidi Ghanem, Bloc 5 — Quartier industriel, 40000 Marrakech</span>
+        <span data-hours>Du lundi au samedi, 8h30 – 19h00</span>
+        <a data-tel href="tel:+212661400512">06 61 40 05 12</a>
+        <a data-email href="mailto:wagarzamtiss@gmail.com">wagarzamtiss@gmail.com</a>
+      </div>
+    </div>
+    <div class="container footer__legal">
+      <p>© <span id="year">2026</span> Wagarzam Tiss, Marrakech. Prix indiqués en dirhams hors taxes, sous réserve de disponibilité.</p>
+    </div>
+  </footer>
+
+  <!-- Bouton WhatsApp flottant -->
+  <a class="wa-float" data-wa href="https://wa.me/212661400512" aria-label="Commander sur WhatsApp">
+    <svg class="ico-wa" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
+    <span>Commander sur WhatsApp</span>
+  </a>
+
+  <!-- Fiche article (remplie par le script) -->
+  <dialog class="modal" id="product-modal" aria-labelledby="pm-title"></dialog>
+
+  <!-- Devis -->
+  <dialog class="drawer" id="quote-drawer" aria-labelledby="quote-title">
+    <div class="drawer__panel">
+      <div class="drawer__head">
+        <h2 id="quote-title">Votre devis</h2>
+        <button type="button" class="icon-btn" data-close aria-label="Fermer le devis">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-close"/></svg>
+        </button>
+      </div>
+      <div class="drawer__body">
+        <ul class="lines" id="quote-lines"></ul>
+        <div class="quote-empty" id="quote-empty">
+          <p>Votre sélection est vide.</p>
+          <button type="button" class="btn btn--ghost" data-go-collection>Parcourir la collection</button>
+        </div>
+        <form class="quote-form" id="quote-form" novalidate>
+          <p class="quote-form__h">Vos coordonnées</p>
+          <label class="field"><span>Nom *</span><input name="nom" required autocomplete="name"><em class="field__err">Indiquez votre nom pour que nous puissions vous répondre.</em></label>
+          <label class="field"><span>Téléphone</span><input name="tel" type="tel" autocomplete="tel" inputmode="tel"></label>
+          <label class="field"><span>Hôtel, riad ou société</span><input name="societe" autocomplete="organization"></label>
+          <label class="field"><span>Ville</span><input name="ville" autocomplete="address-level2"></label>
+          <label class="field"><span>Message</span><textarea name="message" rows="3" placeholder="Couleurs souhaitées, délais, questions…"></textarea></label>
+        </form>
+      </div>
+      <div class="drawer__foot" id="quote-foot">
+        <div class="total"><span>Total indicatif</span><strong id="quote-total">0 DH</strong></div>
+        <p class="total__note" id="quote-note"></p>
+        <button type="button" class="btn btn--wa btn--block" id="send-wa">
+          <svg class="ico-wa" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg> Envoyer sur WhatsApp
+        </button>
+        <div class="drawer__row">
+          <button type="button" class="btn btn--ghost" id="send-mail">Par e-mail</button>
+          <button type="button" class="btn btn--ghost" id="copy-quote">Copier</button>
+          <button type="button" class="link-btn" id="clear-quote">Vider</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Icônes partagées -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></symbol>
+  </svg>
+
+  <script src="js/catalogue.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

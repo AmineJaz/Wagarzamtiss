@@ -1,0 +1,39 @@
+id,categorie,nom,gamme,matiere,usages,couleurs,unite,laize,statut,nouveau,masquer,remise,promo_label,promo_jusqua,taille,prix,prix_promo,images,texture,description
+le-lit,literie,Le Lit,Literie & matelas · Polycoton 50 %,Polycoton 50 %,Chambre | Hôtellerie,,pièce,,en-stock,,,,,,180 × 200 cm,3500,,litLodge | chambreTerracotta,,"Notre literie complète en polycoton 50 %, proposée en deux dimensions standard. Écrivez-nous pour le détail de la composition, les coloris et les délais."
+le-lit,literie,Le Lit,,,,,,,,,,,,,160 × 200 cm,3000,,,,
+drap-housse-coton,linge-de-lit,Drap-housse,Coton 100 %,Coton 100 %,Chambre | Hôtellerie,,pièce,,en-stock,,,,,,180 × 200 cm,246,,litBordureBleue,,"Drap-housse en coton 100 %, doux et respirant, confectionné dans notre atelier de Sidi Ghanem. Coloris sur demande."
+drap-housse-coton,linge-de-lit,Drap-housse,,,,,,,,,,,,,160 × 200 cm,230,,,,
+drap-plat-coton,linge-de-lit,Drap plat,Coton 100 %,Coton 100 %,Chambre | Hôtellerie,,pièce,,en-stock,,,,,,180 × 200 cm,230,,drapBroderieNoire | drapBroderieVerte,,"Drap plat en coton 100 %, confectionné à la main. Bordures brodées et finitions : demandez-nous les possibilités."
+drap-plat-coton,linge-de-lit,Drap plat,,,,,,,,,,,,,160 × 200 cm,230,,,,
+housse-couette-coton,linge-de-lit,Housse de couette,Coton 100 %,Coton 100 %,Chambre | Hôtellerie,,pièce,,en-stock,,,,,,240 × 260 cm,500,,housseBroderieRouge | taieBroderieRouge,,"Housse de couette en coton 100 %, en deux grandes dimensions. Coloris et bordures sur demande."
+housse-couette-coton,linge-de-lit,Housse de couette,,,,,,,,,,,,,240 × 220 cm,460,,,,
+couette-coton,linge-de-lit,Couette,Coton 100 %,Coton 100 %,Chambre | Hôtellerie,,pièce,,en-stock,,,,,,240 × 260 cm,350,,,,"Couette de la gamme coton 100 %, en trois dimensions. Garnissage et grammage : demandez-nous conseil selon la saison et votre établissement."
+couette-coton,linge-de-lit,Couette,,,,,,,,,,,,,240 × 220 cm,300,,,,
+couette-coton,linge-de-lit,Couette,,,,,,,,,,,,,220 × 240 cm,250,,,,
+taie-coton,linge-de-lit,Taie d'oreiller,Coton 100 %,Coton 100 %,Chambre | Hôtellerie,,pièce,,en-stock,,,,,,50 × 70 cm,60,,taieBroderieRouge,,"Taie d'oreiller en coton 100 %, assortie à nos draps et housses de couette."
+drap-housse-polycoton,linge-de-lit,Drap-housse,Polycoton 50 %,Polycoton 50 %,Chambre | Hôtellerie,,pièce,,en-stock,,,,,,180 × 200 cm,180,,,,"Drap-housse en polycoton (50 % coton, 50 % polyester) : il supporte les lavages fréquents et se repasse facilement. Un choix robuste pour l'hôtellerie."
+drap-housse-polycoton,linge-de-lit,Drap-housse,,,,,,,,,,,,,160 × 200 cm,160,,,,
+drap-plat-polycoton,linge-de-lit,Drap plat,Polycoton 50 %,Polycoton 50 %,Chambre | Hôtellerie,,pièce,,en-stock,,,,,,180 × 200 cm,160,,,,"Drap plat en polycoton 50 % : résistant, facile d'entretien, idéal pour les rotations fréquentes."
+drap-plat-polycoton,linge-de-lit,Drap plat,,,,,,,,,,,,,160 × 200 cm,150,,,,
+housse-couette-polycoton,linge-de-lit,Housse de couette,Polycoton 50 %,Polycoton 50 %,Chambre | Hôtellerie,,pièce,,en-stock,,,,,,240 × 260 cm,300,,,,"Housse de couette en polycoton 50 %, en deux dimensions."
+housse-couette-polycoton,linge-de-lit,Housse de couette,,,,,,,,,,,,,220 × 240 cm,350,,,,
+couette-polycoton,linge-de-lit,Couette,Polycoton 50 %,Polycoton 50 %,Chambre | Hôtellerie,,pièce,,en-stock,,,,,,240 × 260 cm,350,,,,"Couette de la gamme polycoton 50 %, en deux dimensions."
+couette-polycoton,linge-de-lit,Couette,,,,,,,,,,,,,220 × 240 cm,300,,,,
+taie-rectangulaire-polycoton,linge-de-lit,Taie rectangulaire,Polycoton 50 %,Polycoton 50 %,Chambre | Hôtellerie,,pièce,,en-stock,,,,,,50 × 70 cm,40,,,,Taie rectangulaire en polycoton 50 %.
+taie-polycoton,linge-de-lit,Taie d'oreiller,Polycoton 50 %,Polycoton 50 %,Chambre | Hôtellerie,,pièce,,en-stock,,,,,,50 × 70 cm,35,,,,Taie d'oreiller en polycoton 50 %.
+serviette-toilette,bain,Serviette de toilette,Coton 100 %,Coton 100 %,Salle de bain | Hôtellerie,,pièce,,en-stock,,,,,,180 × 100 cm,180,,,,"Serviettes en coton 100 %, du grand drap de bain à la serviette invité : six formats pour équiper une salle de bain complète."
+serviette-toilette,bain,Serviette de toilette,,,,,,,,,,,,,150 × 90 cm,120,,,,
+serviette-toilette,bain,Serviette de toilette,,,,,,,,,,,,,170 × 70 cm,85,,,,
+serviette-toilette,bain,Serviette de toilette,,,,,,,,,,,,,50 × 90 cm,45,,,,
+serviette-toilette,bain,Serviette de toilette,,,,,,,,,,,,,30 × 50 cm,25,,,,
+serviette-toilette,bain,Serviette de toilette,,,,,,,,,,,,,30 × 30 cm,20,,,,
+serviette-piscine,bain,Serviette de piscine,Coton 100 %,Coton 100 %,Piscine | Hôtellerie,,pièce,,en-stock,,,,,,Taille standard,200,,,,"Serviette de piscine en coton 100 %, taille standard."
+tapis-bain,bain,Tapis de bain,Coton 100 %,Coton 100 %,Salle de bain | Hôtellerie,,pièce,,en-stock,,,,,,50 × 90 cm,50,,,,Tapis de bain en coton 100 %.
+coton-percale,tissus,Coton percale,Tissu au mètre,Coton percale,Chambre | Sur-mesure,,mètre,,en-stock,,,,,,Au mètre,,,,,"Tissage serré, toucher frais et mat : la matière classique du beau linge de lit. Au mètre, ou confectionné dans notre atelier."
+coton-de-soie,tissus,Coton de soie,Tissu au mètre,Coton de soie,Chambre | Sur-mesure,,mètre,,en-stock,,,,,,Au mètre,,,,,"Un toucher soyeux et un léger lustre, pour un linge de lit plus habillé."
+lin,tissus,Lin,Tissu au mètre,Lin,Chambre | Table | Sur-mesure,,mètre,,en-stock,,,,,,Au mètre,,,,,"Fibre naturelle et respirante, qui se patine joliment au fil du temps."
+coton-exterieur,tissus,Coton traité extérieur,Tissu au mètre,Coton traité extérieur,Extérieur | Piscine | Sur-mesure,,mètre,,en-stock,,,,,,Au mètre,,,,,"Des cotons traités pour l'extérieur : coussins de terrasse, bords de piscine, salons de jardin."
+nappes,deco,Nappes & linge de table,Sur mesure,,Table | Hôtellerie,,pièce,,sur-commande,,,,,,Sur mesure,,,nappe,,"Nappes et linge de table confectionnés sur mesure, pour la maison comme pour la restauration."
+poufs,deco,Poufs & coussins de sol,Sur commande,,Déco | Extérieur | Hôtellerie,,pièce,,sur-commande,,,,,,Sur mesure,,,salonPoufs,,"Poufs et coussins de sol pour salons, lodges et espaces extérieurs."
+tote-bags,deco,Tote bags,Sur commande,,Déco,,pièce,,sur-commande,,,,,,Modèle au choix,,,,toile,"Tote bags en tissu, sur commande. Écrivez-nous pour les modèles, quantités et délais."
+parasols,deco,Parasols,Sur commande,,Extérieur | Piscine | Hôtellerie,,pièce,,sur-commande,,,,,,Sur mesure,,,,exterieur,"Parasols pour piscines et terrasses, sur commande."
